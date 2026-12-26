@@ -135,7 +135,7 @@ Vendors should consult the appropriate county department for current requirement
 
 ## Recognition
 
-MarketKey won the **Congressional App Challenge**, recognizing its approach to using technology to address a real-world community problem.
+MarketKey was submitted to the **Congressional App Challenge**, a national competition recognizing student innovation in technology and civic problem-solving.
 
 ## License
 
